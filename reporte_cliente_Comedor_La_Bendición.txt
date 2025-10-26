@@ -1,0 +1,8 @@
+id | fecha | producto | cliente | cantidad | precio_unit | total | anulada | Producto | Cliente
+-----------------------------------------------------------------------------------------------
+3 | 2025-10-03 09:45:00 | Arroz 1kg | Comedor La Bendición | 25 | 12.25 | 306.25 | False | Arroz 1kg | Comedor La Bendición
+17 | 2025-10-13 09:10:00 | Coca Cola 600ml | Comedor La Bendición | 50 | 7.25 | 362.5 | False | Coca Cola 600ml | Comedor La Bendición
+26 | 2025-10-20 13:10:00 | Frijol Negro 1kg | Comedor La Bendición | 18 | 13.75 | 247.5 | False | Frijol Negro 1kg | Comedor La Bendición
+29 | 2025-10-22 09:55:00 | Aceite Vegetal 1L | Comedor La Bendición | 10 | 22.0 | 220.0 | False | Aceite Vegetal 1L | Comedor La Bendición
+34 | 2025-10-24 08:15:00 | Huevos docena | Comedor La Bendición | 12 | 28.0 | 336.0 | False | Huevos docena | Comedor La Bendición
+38 | 2025-10-24 15:00:00 | Pan Molde Blanco | Comedor La Bendición | 30 | 16.25 | 487.5 | False | Pan Molde Blanco | Comedor La Bendición

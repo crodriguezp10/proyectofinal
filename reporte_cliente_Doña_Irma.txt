@@ -1,0 +1,5 @@
+id | fecha | producto | cliente | cantidad | precio_unit | total | anulada | Producto | Cliente
+-----------------------------------------------------------------------------------------------
+5 | 2025-10-04 08:42:00 | Detergente 1kg | Doña Irma | 8 | 19.25 | 154.0 | False | Detergente 1kg | Doña Irma
+19 | 2025-10-15 10:25:00 | Atún en Agua 140g | Doña Irma | 10 | 11.0 | 110.0 | False | Atún en Agua 140g | Doña Irma
+27 | 2025-10-20 18:00:00 | Café Molido 200g | Doña Irma | 3 | 31.5 | 94.5 | False | Café Molido 200g | Doña Irma
